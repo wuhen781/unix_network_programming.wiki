@@ -1,6 +1,5 @@
 Welcome to the unix_network_programming wiki!
 
-![image](https://user-images.githubusercontent.com/22366410/189522917-df079657-c465-4e32-b6cd-8ac5d1fc563c.png)
 !https://user-images.githubusercontent.com/22366410/189522917-df079657-c465-4e32-b6cd-8ac5d1fc563c.png!
 
 int socket(int domain, int type, int protocol);
@@ -24,3 +23,17 @@ sockfd //return from socket function
 int listen (int sockfd, int backlog);
 sockfd //return from socket function
 backlog //limit the number of outstanding connections in the socket's listen queue
+
+int accept (int sockfd, struct sockaddr *cliaddr, socklen_t *addrlen);
+
+int close (intsockfd);
+
+#include <unistd.h>
+pid_t fork(void);
+int execl (const char *pathname, const char *arg0, ... /* (char *) 0 */ );
+int execv (const char *pathname, char *constargv[]);
+int execle (const char *pathname, const char *arg0, .../* (char *) 0, char *constenvp[] */ );
+
+int execve (const char *pathname, char *constargv[], char *constenvp[]);
+int execlp (const char *filename, const char *arg0, ... /* (char *) 0 */ );
+int execvp (const char *filename, char *constargv[]);
